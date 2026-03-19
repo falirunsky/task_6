@@ -1,0 +1,14 @@
+C:\Users\maksi\Desktop\task_4\task_6\bin\Debug\net10.0\task_6.exe
+C:\Users\maksi\Desktop\task_4\task_6\bin\Debug\net10.0\task_6.deps.json
+C:\Users\maksi\Desktop\task_4\task_6\bin\Debug\net10.0\task_6.runtimeconfig.json
+C:\Users\maksi\Desktop\task_4\task_6\bin\Debug\net10.0\task_6.dll
+C:\Users\maksi\Desktop\task_4\task_6\bin\Debug\net10.0\task_6.pdb
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.AssemblyInfoInputs.cache
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.AssemblyInfo.cs
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.csproj.CoreCompileInputs.cache
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.dll
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\refint\task_6.dll
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.pdb
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\task_6.genruntimeconfig.cache
+C:\Users\maksi\Desktop\task_4\task_6\obj\Debug\net10.0\ref\task_6.dll
